@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = publishedPosts.find((p) => p.slug === params.slug)
   if (!post) return {}
 
-  const title = `${post.title} | Adithya Narayana Holla`
+  const title = `${post.title} | Adithya Holla`
   const url = `https://www.adithyaholla.com/blog/${post.slug}`
 
   return {
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       publishedTime: post.datePublished,
       modifiedTime: post.dateModified || post.datePublished,
-      authors: ["Adithya Narayana Holla"],
+      authors: ["Adithya Holla"],
       images: [],
     },
     twitter: {

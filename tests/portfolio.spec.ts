@@ -312,7 +312,7 @@ for (const scheme of ["light", "dark"] as const) {
       await page.goto(path)
       await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1)
       await expect(page.getByRole("navigation", { name: "Main navigation" })).toBeVisible()
-      expect((await page.title()).split("Adithya Narayana Holla").length - 1).toBe(1)
+      expect((await page.title()).split("Adithya Holla").length - 1).toBe(1)
       await expect
         .poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
         .toBe(true)

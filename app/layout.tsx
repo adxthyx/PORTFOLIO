@@ -27,15 +27,15 @@ export const metadata: Metadata = {
     canonical: "https://www.adithyaholla.com",
   },
   title: {
-    default: "Adithya Narayana Holla | Software Engineer – AI/ML & Generative AI",
-    template: "%s | Adithya Narayana Holla",
+    default: "Adithya Holla | AI/ML Software Engineer at HPE",
+    template: "%s | Adithya Holla",
   },
   description:
-    "Adithya Narayana Holla is a Software Engineer at Hewlett Packard Enterprise building AI/ML solutions, Generative AI, RAG systems, and LLM applications using Python, FastAPI, LangChain, and Next.js.",
+    "Adithya Holla (Adithya Narayana Holla) is a Bengaluru-based software engineer at Hewlett Packard Enterprise building generative AI, RAG and LLM applications.",
   keywords: undefined, // Avoid legacy keywords tag
-  authors: [{ name: "Adithya Narayana Holla", url: "https://www.adithyaholla.com" }],
-  creator: "Adithya Narayana Holla",
-  publisher: "Adithya Narayana Holla",
+  authors: [{ name: "Adithya Holla", url: "https://www.adithyaholla.com" }],
+  creator: "Adithya Holla",
+  publisher: "Adithya Holla",
   formatDetection: {
     email: false,
     address: false,
@@ -56,30 +56,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://www.adithyaholla.com",
-    siteName: "Adithya Narayana Holla",
-    title: "Adithya Narayana Holla | Software Engineer – AI/ML & Generative AI",
+    siteName: "Adithya Holla",
+    title: "Adithya Holla | AI/ML Software Engineer at HPE",
     description:
-      "Software Engineer at Hewlett Packard Enterprise building AI/ML solutions, Generative AI, RAG systems, and LLM applications with Python, FastAPI, LangChain, and Next.js.",
+      "Adithya Holla (Adithya Narayana Holla) is a Bengaluru-based software engineer at Hewlett Packard Enterprise building generative AI, RAG and LLM applications.",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Adithya Narayana Holla — Software Engineer at Hewlett Packard Enterprise",
+        alt: "Adithya Holla — Software Engineer at Hewlett Packard Enterprise",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adithya Narayana Holla | Software Engineer – AI/ML & Generative AI",
+    title: "Adithya Holla | AI/ML Software Engineer at HPE",
     description:
-      "Software Engineer at Hewlett Packard Enterprise building AI/ML solutions, Generative AI, RAG systems, and LLM applications.",
+      "Adithya Holla (Adithya Narayana Holla) is a Bengaluru-based software engineer at Hewlett Packard Enterprise building generative AI, RAG and LLM applications.",
     images: ["/opengraph-image"],
-  },
-  icons: {
-    icon: [{ url: "/image.png", sizes: "1254x1254", type: "image/png" }],
-    shortcut: "/image.png",
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
 }
 

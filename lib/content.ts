@@ -31,6 +31,7 @@ export interface Post {
 export interface Profile {
   username: string
   displayName: string
+  headline: string
   role: string
   subreddit: string
   cakeDay: string
@@ -47,12 +48,13 @@ export interface Profile {
 
 export const profile: Profile = {
   username: "u/adxthyx",
-  displayName: "Adithya Narayana Holla",
+  displayName: "Adithya Holla",
+  headline: "Adithya Holla, AI/ML Software Engineer at HPE",
   role: "Software Engineer @ HPE · AI/ML",
   subreddit: "r/adithya",
   cakeDay: "2025-09-01",
   baseKarma: 2847,
-  avatar: "/a.jpeg",
+  avatar: "/adithya-holla.jpg",
   resumePath: "/resume.pdf",
   links: {
     github: "https://github.com/adxthyx",

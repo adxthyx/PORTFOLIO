@@ -86,7 +86,7 @@ export function RecruiterView({ onExit, onContact, onResume, onSelectPost }: Rec
               width={80}
               height={80}
               sizes="80px"
-              alt={`${profile.displayName} portrait`}
+              alt={profile.displayName}
               className="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover border-4 border-card bg-card mb-3"
             />
             <h1 className="text-xl sm:text-3xl font-bold text-foreground">{profile.displayName}</h1>

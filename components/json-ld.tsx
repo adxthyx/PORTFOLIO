@@ -8,10 +8,10 @@ export function PersonJsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": `${BASE_URL}/#person`,
-    name: "Adithya Narayana Holla",
-    alternateName: ["Adithya Holla", "Adithya N", "adxthyx"],
+    name: "Adithya Holla",
+    alternateName: ["Adithya Narayana Holla", "Adithya N", "adxthyx"],
     url: BASE_URL,
-    image: `${BASE_URL}/a.jpeg`,
+    image: `${BASE_URL}/adithya-holla.jpg`,
     jobTitle: "Software Engineer",
     worksFor: {
       "@type": "Organization",
@@ -64,10 +64,10 @@ export function WebSiteJsonLd() {
     "@type": "WebSite",
     "@id": `${BASE_URL}/#website`,
     url: BASE_URL,
-    name: "Adithya Narayana Holla | Software Engineer – AI/ML & Generative AI",
+    name: "Adithya Holla",
     alternateName: "Adithya Holla Portfolio",
     description:
-      "Personal portfolio and engineering projects of Adithya Narayana Holla, Software Engineer at Hewlett Packard Enterprise focusing on AI/ML, Generative AI, RAG, and LLM applications.",
+      "Personal portfolio and engineering projects of Adithya Holla, Software Engineer at Hewlett Packard Enterprise focusing on AI/ML, Generative AI, RAG, and LLM applications.",
     publisher: {
       "@id": `${BASE_URL}/#person`,
     },

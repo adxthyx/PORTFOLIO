@@ -28,14 +28,14 @@ import {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Adithya Narayana Holla is a Software Engineer at Hewlett Packard Enterprise (HPE) specializing in AI/ML, Generative AI, RAG systems, and full-stack software development with Python, FastAPI, LangChain, and Next.js.",
+    "Adithya Holla is a Software Engineer at Hewlett Packard Enterprise (HPE) specializing in AI/ML, Generative AI, RAG systems, and full-stack software development with Python, FastAPI, LangChain, and Next.js.",
   alternates: {
     canonical: "https://www.adithyaholla.com/about",
   },
   openGraph: {
     type: "profile",
     url: "https://www.adithyaholla.com/about",
-    title: "About Adithya Narayana Holla | Software Engineer – AI/ML & Generative AI",
+    title: "About Adithya Holla | AI/ML Software Engineer at HPE",
     description:
       "Software Engineer at Hewlett Packard Enterprise building AI/ML solutions, Generative AI, RAG systems, and LLM applications.",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Adithya Narayana Holla — Software Engineer at Hewlett Packard Enterprise",
+        alt: "Adithya Holla — Software Engineer at Hewlett Packard Enterprise",
       },
     ],
   },
@@ -53,7 +53,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-canvas text-foreground">
       <ProfilePageJsonLd
-        title="About Adithya Narayana Holla"
+        title="About Adithya Holla"
         description="Software Engineer at Hewlett Packard Enterprise specializing in AI/ML, Generative AI, RAG systems, and LLM applications."
         url="https://www.adithyaholla.com/about"
       />
@@ -72,8 +72,8 @@ export default function AboutPage() {
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
             <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-4 border-card bg-secondary flex-shrink-0 shadow-md">
               <Image
-                src="/a.jpeg"
-                alt="Adithya Narayana Holla — Software Engineer at Hewlett Packard Enterprise"
+                src="/adithya-holla.jpg"
+                alt="Adithya Holla"
                 width={112}
                 height={112}
                 priority
@@ -84,7 +84,7 @@ export default function AboutPage() {
             <div className="space-y-2 flex-1">
               <div className="flex flex-wrap items-center gap-2">
                 <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-foreground">
-                  Adithya Narayana Holla
+                  Adithya Holla
                 </h1>
                 <Badge variant="secondary" className="bg-brand/10 text-brand border-brand/20">
                   u/adxthyx
