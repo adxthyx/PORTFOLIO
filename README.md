@@ -61,7 +61,7 @@ Tests use installed Chrome on macOS. Elsewhere, install the test browser with `p
 - `components/header.tsx`, `sidebar.tsx`, and `site-footer.tsx` define the shared navigation and community identity.
 - `app/globals.css` and `tailwind.config.ts` define the theme, typography, focus styles, and motion preferences.
 - Dark surfaces use `#0E1113`, `#181C1F`, and `#22272B`; borders use `#30363B`. Bright `#FF4500` accents include the header logo and “Say hello” button, paired with charcoal text for 5.51:1 contrast. Small orange text uses `#FF5A1F` on dark surfaces, and other white-text primary buttons use `#C93600` (5.24:1 contrast). Project illustrations stay neutral; the retrieval chart keeps blue data bars and app screenshots retain their actual colors.
-- The supplied `public/image.png` is linked unchanged as the browser-tab icon in `app/layout.tsx`. `components/theme-provider.tsx` synchronizes the toolbar color with the selected theme.
+- Browser and search icons come from `app/icon.png` (192px), `app/apple-icon.png` (180px) and `app/favicon.ico` (48px), all generated from `public/image.png` on an opaque `#0e1113` background. `components/theme-provider.tsx` synchronizes the toolbar color with the selected theme.
 - `lib/use-portfolio-navigation.ts`, `use-feed-preferences.ts`, and `browser-store.ts` manage navigation and personal browser state.
 - `app/api/` contains the contact, assistant, and coding activity endpoints.
 - `public/resume.pdf` is the downloadable résumé.

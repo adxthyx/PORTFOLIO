@@ -51,7 +51,7 @@ export function ProfileCard({ onJoin, onResume, onAskAI }: ProfileCardProps) {
           <div className="relative shrink-0">
             <Image
               src={profile.avatar}
-              alt={`${profile.displayName} avatar`}
+              alt={profile.displayName}
               width={56}
               height={56}
               priority

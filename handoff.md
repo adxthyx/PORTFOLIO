@@ -1,6 +1,24 @@
-# Portfolio — updated 2026-10-10
+# Portfolio — updated 2026-12-17
 
-## Current goal: Reddit look restored (branch `reddit-restore`)
+## Current goal: "Adithya Holla" brand + permanent icons (branch `reddit-restore`, uncommitted)
+
+- **Icons (done):** v0 defaults removed from `public/` (`apple-icon.png`, `icon.svg`, `icon-{light,dark}-32x32.png`). New `app/icon.png` (192), `app/apple-icon.png` (180), `app/favicon.ico` (48/32/16), all on opaque `#0e1113` with padding. Explicit `icons` block removed from `app/layout.tsx`; Next emits hashed `/icon.png?…` and `/apple-icon.png?…` URLs (kept per user).
+- **Name/metadata (done):** title `Adithya Holla | AI/ML Software Engineer at HPE`, template `%s | Adithya Holla`, description (exact) on meta/OG/Twitter, `og:site_name` "Adithya Holla". Subpage metadata renamed. `profile.displayName` = "Adithya Holla"; new `profile.headline` = "Adithya Holla, AI/ML Software Engineer at HPE" drives the homepage sr-only H1. Recruiter-mode visible H1 is now "Adithya Holla" (only H1 there). `/about` visible H1 is "Adithya Holla"; its intro sentence keeps "Adithya Narayana Holla" once.
+- **JSON-LD (done):** one Person (name "Adithya Holla", alternateName "Adithya Narayana Holla" string, image `/adithya-holla.jpg`), one WebSite (name "Adithya Holla"). Dropped alternateNames "Adithya N" and "adxthyx".
+- **Photo (done):** `public/a.jpeg` → `public/adithya-holla.jpg` (git mv). `public/a.png` untouched.
+- **robots.txt (done):** disallow `/api/` only.
+- **OG image:** shows the Reddit-style post card with visible text "Adithya Narayana Holla", no photo, no v0 logo. Its `alt` export was renamed; visible text was NOT changed (not requested).
+- **Verified:** `pnpm lint`, `pnpm build`, `pnpm test:e2e` (38 passed, 4 skipped). Server HTML for `/` and `/about` checked: one `<title>`, one H1 per page, one Person and one WebSite JSON-LD, correct icon links.
+- **Not committed.** Diff shown to user; waiting for approval. Untracked screenshot in repo root must stay out of commits.
+
+## Open items
+- Visible byline in `app/blog/[slug]/page.tsx:85` still says "by Adithya Narayana Holla"; OG image visible text still says the old name. Not changed.
+- `components/json-ld.tsx` ProfilePage/Person descriptions and `app/about` description still mention HPE; no change needed.
+- `public/a.png` unused personal photo, left alone.
+
+---
+
+## Previous goal: Reddit look restored (branch `reddit-restore`)
 
 User felt the Codex refresh (`32c7d19`, PR #7) made the site bland and wanted the Reddit elements back from the Aug 15 version (`64625fe`). Done as a **hybrid**: Reddit UI restored on top of the current code. Old sources were read with `git show 64625fe:<path>`.
 
@@ -17,7 +35,7 @@ User felt the Codex refresh (`32c7d19`, PR #7) made the site bland and wanted th
 - The legacy `?post=` test flaked once under parallel load but passed 3/3 in isolation.
 
 ## Next steps
-- The user should review it visually and then decide whether to push or open a PR. It is committed locally on `reddit-restore` and not pushed.
+- `reddit-restore` is pushed to origin (2026-10-10) but no PR is open yet: https://github.com/adxthyx/PORTFOLIO/pull/new/reddit-restore. The user needs to review it and decide whether to merge.
 - Hot sort puts the older about posts (May/June dates) below all the projects; only the pinned AMA stays on top. If the user wants them higher, consider a gentler decay.
 - Old notes: the remote branches `clearweb-on-main` and `codex/portfolio-refresh` are redundant. Multicity Routing needs its stack and details from the user.
 

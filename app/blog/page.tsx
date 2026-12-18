@@ -9,10 +9,10 @@ import { formatPostDate } from "@/lib/post-utils"
 
 export const metadata: Metadata = {
   title: "Engineering notes",
-  description: "Notes and lessons on AI, RAG systems, and building software by Adithya Narayana Holla.",
+  description: "Notes and lessons on AI, RAG systems, and building software by Adithya Holla.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Engineering notes | Adithya Narayana Holla",
+    title: "Engineering notes | Adithya Holla",
     url: "/blog",
     description: "Things learned while building AI tools and web applications.",
   },

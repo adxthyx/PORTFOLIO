@@ -182,7 +182,7 @@ export default function Portfolio() {
           <div className="mx-auto flex max-w-7xl flex-col gap-4 p-3 sm:gap-6 sm:p-4 lg:flex-row">
             <main id="main-content" className="min-w-0 flex-1">
               <h1 className="sr-only">
-                {profile.displayName}, {profile.role}
+                {profile.headline}
               </h1>
               <Feed
                 posts={allPosts}

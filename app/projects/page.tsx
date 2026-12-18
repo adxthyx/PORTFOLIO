@@ -10,10 +10,10 @@ import { BreadcrumbJsonLd } from "@/components/json-ld"
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "AI assistants, retrieval experiments, an offline Android app, and web projects by Adithya Narayana Holla. Problems, personal contributions, decisions, and outcomes.",
+    "AI assistants, retrieval experiments, an offline Android app, and web projects by Adithya Holla. Problems, personal contributions, decisions, and outcomes.",
   alternates: { canonical: "/projects" },
   openGraph: {
-    title: "Projects | Adithya Narayana Holla",
+    title: "Projects | Adithya Holla",
     url: "/projects",
     description: "The engineering behind my AI, Android, and web projects.",
   },
